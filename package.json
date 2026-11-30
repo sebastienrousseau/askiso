@@ -4,7 +4,7 @@
   "description": "Browser checks for askiso.io: puppeteer-core drives Chrome and axe-core audits WCAG 2.2 AA. Installed with npm ci from the committed lockfile.",
   "license": "Apache-2.0 OR MIT",
   "devDependencies": {
-    "axe-core": "4.14.0",
+    "axe-core": "4.14.1",
     "puppeteer-core": "25.17.0"
   }
 }
