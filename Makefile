@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2026 Sebastien Rousseau <sebastian.rousseau@gmail.com>
+# SPDX-FileCopyrightText: 2026 Sebastien Rousseau <sebastienrousseau@users.noreply.github.com>
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 
 # Versions increment by 0.0.1 and only by 0.0.1: v0.1.0 follows v0.0.999, not

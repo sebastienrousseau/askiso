@@ -47,7 +47,7 @@ go test -v -race ./...
 3. **SPDX Headers**: Every Go and script file must begin with:
 
    ```go
-   // SPDX-FileCopyrightText: 2026 Sebastien Rousseau <sebastian.rousseau@gmail.com>
+   // SPDX-FileCopyrightText: 2026 Sebastien Rousseau <sebastienrousseau@users.noreply.github.com>
    // SPDX-License-Identifier: Apache-2.0 OR MIT
    ```
 

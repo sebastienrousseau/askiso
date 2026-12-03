@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2026 Sebastien Rousseau <sebastian.rousseau@gmail.com>
+# SPDX-FileCopyrightText: 2026 Sebastien Rousseau <sebastienrousseau@users.noreply.github.com>
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 
 version: 2
@@ -173,7 +173,7 @@ nfpms:
     package_name: askiso
     vendor: Sebastien Rousseau
     homepage: https://askiso.io
-    maintainer: Sebastien Rousseau <sebastian.rousseau@gmail.com>
+    maintainer: Sebastien Rousseau <sebastienrousseau@users.noreply.github.com>
     description: |-
       ISO 20022 reference tooling.
       Search, lint, validate, generate and convert ISO 20022 financial messages,
