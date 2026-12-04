@@ -1,0 +1,43 @@
+{
+  "$schema": "https://glama.ai/api/mcp/v1/schemas/glama.json",
+  "maintainers": [
+    "sebastienrousseau"
+  ],
+  "title": "askiso: ISO 20022 search, lint, validation, generation and MT translation",
+  "display_name": "AskISO MCP",
+  "description": "Model Context Protocol server for ISO 20022 payment messages. Lets an AI assistant check the specification instead of recalling it, with 10 tools: search the 2,845 published message definitions, inspect a message, lint IBAN, BIC, currency and UETR fields, apply the CBPR+ rule profiles, validate against XSDs you download, generate sample messages, translate between SWIFT MT and ISO 20022, look up external codes, diff schema versions and convert XML to JSON and back. Runs locally over stdio and needs no credentials or configuration to start.",
+  "version": "0.0.8",
+  "repository": "https://github.com/sebastienrousseau/askiso",
+  "homepage": "https://askiso.io",
+  "license": "Apache-2.0 OR MIT",
+  "language": "Go",
+  "runtime": "docker",
+  "categories": [
+    "finance",
+    "developer-tools"
+  ],
+  "tags": [
+    "iso20022",
+    "payments",
+    "swift",
+    "mt103",
+    "cbpr-plus",
+    "pacs.008",
+    "pain.001",
+    "camt.053",
+    "xsd",
+    "validation",
+    "local-first",
+    "offline",
+    "go",
+    "mcp"
+  ],
+  "mcpServers": {
+    "askiso": {
+      "command": "askiso-mcp"
+    }
+  },
+  "installation": {
+    "go": "go install github.com/sebastienrousseau/askiso/cmd/askiso-mcp@latest"
+  }
+}

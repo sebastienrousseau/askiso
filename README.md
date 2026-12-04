@@ -22,6 +22,7 @@ row and demo block.
   <a href="https://scorecard.dev/viewer/?uri=github.com/sebastienrousseau/askiso"><img src="https://img.shields.io/ossf-scorecard/github.com/sebastienrousseau/askiso?style=for-the-badge&label=OpenSSF%20Scorecard&logo=openssf" alt="OpenSSF Scorecard" height="28" /></a>
   <a href="LICENSE-APACHE"><img src="https://img.shields.io/badge/license-Apache--2.0%20OR%20MIT-blue.svg?style=for-the-badge" alt="License: Apache-2.0 OR MIT" height="28" /></a>
   <a href="go.mod"><img src="https://img.shields.io/badge/go-1.26.11%2B-93450a.svg?style=for-the-badge&logo=go" alt="Go 1.26.11+" height="28" /></a>
+  <a href="https://glama.ai/mcp/servers/sebastienrousseau/askiso"><img src="https://glama.ai/mcp/servers/sebastienrousseau/askiso/badges/score.svg" alt="Glama MCP server score" height="28" /></a>
 </p>
 
 <p align="center">
