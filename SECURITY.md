@@ -43,7 +43,7 @@ If you discover a security vulnerability in AskISO, please report it privately:
 * **Preferred**: [open a draft advisory](https://github.com/sebastienrousseau/askiso/security/advisories/new)
   through GitHub Security Advisories. It keeps the report private until a fix ships
   and produces a CVE without extra work.
-* **Email**: `sebastian.rousseau@gmail.com`
+* **Private report**: [GitHub private reporting](https://github.com/sebastienrousseau/askiso/security/advisories/new)
 * Please include steps to reproduce, sample payloads, and expected vs actual behaviour.
 
 Please do not open a public issue for a vulnerability, and please give the timeline
