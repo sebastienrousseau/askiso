@@ -11,6 +11,15 @@ its pull requests and the SHA-256 of every download.
 
 ## [Unreleased]
 
+### Changed
+
+- askiso.io is published from its own repository,
+  [askiso.github.io](https://github.com/sebastienrousseau/askiso.github.io),
+  and served from Cloudflare Workers. It builds the WebAssembly engine and
+  the message pages from this repository at a pinned commit. This
+  repository no longer deploys to GitHub Pages: the Website workflow and
+  the CNAME and `.nojekyll` files `make web` wrote are gone.
+
 ## [0.0.8] - 2026-11-23
 
 ### Fixed
