@@ -233,6 +233,11 @@ sessions-record:
 	go run ./scripts/sessions -record
 
 # --- website ---------------------------------------------------------------
+# askiso.io is built and published from sebastienrousseau/askiso.github.io,
+# which builds the engine and the message pages from this repository at a
+# pinned commit and serves them from Cloudflare Workers. These targets stay
+# for working on the engine and the pages locally; nothing here publishes.
+#
 # askiso.io is content built by ssg plus pkg/iso20022 compiled to WebAssembly,
 # so the browser runs exactly the same engine as the CLI. It ships no schemas:
 # light mode only.
@@ -348,19 +353,6 @@ web:
 	@# characters of the body, plus breadcrumbs and a SoftwareApplication node.
 	@# After the release stamp, so the software markup can name the version.
 	@python3 scripts/seo-enrich.py $(WEB_OUT)
-	@printf 'askiso.io\n' > $(WEB_OUT)/CNAME
-	@# Without this GitHub Pages runs its Jekyll filter over the artefact and
-	@# drops anything beginning with a dot or an underscore — which silently
-	@# removes /.well-known/mcp.json, the file that tells an assistant AskISO
-	@# has an MCP server it can use.
-	@touch $(WEB_OUT)/.nojekyll
-	@# GitHub Pages will not serve a dot directory even with .nojekyll present:
-	@# the files are provably in the uploaded artefact and /.well-known/mcp.json
-	@# still returns 404. Publish the same manifests at the site root so they
-	@# are reachable at all, and point agents.txt at those copies. The canonical
-	@# paths stay in place for the day the site moves to a host that serves them.
-	@test -f $(WEB_OUT)/.well-known/mcp.json && cp -f $(WEB_OUT)/.well-known/mcp.json $(WEB_OUT)/mcp.json || true
-	@test -f $(WEB_OUT)/.well-known/ai-plugin.json && cp -f $(WEB_OUT)/.well-known/ai-plugin.json $(WEB_OUT)/ai-plugin.json || true
 	@# ssg writes a copy of the site-level files into every page directory. With
 	@# one page that is invisible; with 2,845 it is 110 MB of duplicated
 	@# sitemaps, and every one of them is a wrong URL set for that subdirectory

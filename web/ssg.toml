@@ -1,9 +1,10 @@
 # askiso.io — Shokunin SSG configuration.
 #
 # Paths are relative to the directory ssg is invoked from, which is the
-# repository root (see `make web`). The output directory is the artefact
-# GitHub Pages publishes; the WebAssembly bundle is copied in after the
-# content build, because ssg does not know about the Go toolchain.
+# repository root (see `make web`). The output directory is a local build:
+# askiso.io itself is published from sebastienrousseau/askiso.github.io.
+# The WebAssembly bundle is copied in after the content build, because ssg
+# does not know about the Go toolchain.
 
 site_name = "AskISO"
 site_title = "AskISO — the developer's ISO 20022 toolchain"
