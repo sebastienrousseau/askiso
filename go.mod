@@ -1,6 +1,6 @@
 module github.com/sebastienrousseau/askiso
 
-go 1.26.11
+go 1.26.12
 
 require (
 	github.com/alecthomas/chroma/v2 v2.27.0
@@ -46,5 +46,5 @@ require (
 	github.com/xo/terminfo v1.0.0 // indirect
 	github.com/yuin/goldmark v1.8.6 // indirect
 	github.com/yuin/goldmark-emoji v1.0.6 // indirect
-	golang.org/x/net v0.62.0 // indirect
+	golang.org/x/net v0.64.0 // indirect
 )
