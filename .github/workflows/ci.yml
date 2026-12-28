@@ -72,7 +72,7 @@ jobs:
       - name: Complexity against the baseline
         run: bash scripts/complexity-check.sh
 
-      - uses: golangci/golangci-lint-action@ba0d7d2ec06a0ea1cb5fa41b2e4a3ab91d21278a # v9.3.0
+      - uses: golangci/golangci-lint-action@7ea8a6a1a5d2fe712d3dd4b2c555144a110eb5b6 # v10.0.0
         with:
           version: latest
 
@@ -283,15 +283,15 @@ jobs:
         run: |
           go install github.com/securego/gosec/v2/cmd/gosec@v2.22.8
           gosec -exclude-generated -fmt sarif -out gosec.sarif ./...
-      - uses: github/codeql-action/upload-sarif@915412ff23e8b7659517e607487dbeae018f2934 # v3
+      - uses: github/codeql-action/upload-sarif@536ab0cf61cdc964bbc218ac93b5274e7c297b2c # v3
         if: ${{ !cancelled() && hashFiles('gosec.sarif') != '' }}
         with:
           sarif_file: gosec.sarif
 
-      - uses: github/codeql-action/init@915412ff23e8b7659517e607487dbeae018f2934 # v3
+      - uses: github/codeql-action/init@536ab0cf61cdc964bbc218ac93b5274e7c297b2c # v3
         with:
           languages: go
-      - uses: github/codeql-action/analyze@915412ff23e8b7659517e607487dbeae018f2934 # v3
+      - uses: github/codeql-action/analyze@536ab0cf61cdc964bbc218ac93b5274e7c297b2c # v3
 
   dependency-review:
     name: Dependency review
